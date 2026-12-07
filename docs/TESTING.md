@@ -4,7 +4,7 @@
 
 Host: Apple M3 Pro, ARM64, 11 CPU / 14 GPU cores, 18 GB memory. macOS 27.3 (26C5047e), Xcode 27.2 (27B52), SDK 27.2, Swift 6.4.2. Checks ran in a restricted coding process on the Mac. No user media was opened or uploaded.
 
-Tested implementation commit: `6e9afb2` (subsequent documentation-only commits do not change the tested executable).
+The tested local implementation `6e9afb2` and [published implementation `6041f2b`](https://github.com/RDBeefySquiddy/MetalFXPlayer/commit/6041f2b11376d64d564a9089b4b181e2d7bbb047) have the same Git tree, `977fc6a031175d2ad518c1b6534a9c14050dba34`. Subsequent commits only change documentation.
 
 | Check | Result | Evidence / limit |
 | --- | --- | --- |

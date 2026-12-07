@@ -94,11 +94,4 @@ git commit -m "Describe the concrete change"
 git push -u origin feature/native-metalfx
 ```
 
-For an initially empty remote and the locally prepared repository, publish the initialization commit first, then the feature branch:
-
-```bash
-git push -u origin main
-git push -u origin feature/native-metalfx
-```
-
-Do not use these initialization commands against an existing conflicting remote history. Fetch and inspect first. When GitHub connector access is restricted to selected repositories, enable this repository for that installation or push from your own authenticated terminal. Never put credentials in project files.
+The repository is initialized. Review the development branch in [draft pull request #1](https://github.com/RDBeefySquiddy/MetalFXPlayer/pull/1). For an existing clone, run `git fetch origin` and inspect `git status -sb` before publishing further changes.

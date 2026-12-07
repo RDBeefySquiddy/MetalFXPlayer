@@ -20,18 +20,17 @@ See TESTING.md for details, including the initial blocked DWARF generation and t
 
 ## Repository state
 
-Remote: `https://github.com/RDBeefySquiddy/MetalFXPlayer` (created by the owner). Local project folder is `MetalFXPlayer` under the coding task workspace, with a local Git repository and `feature/native-metalfx` branch.
+The [development branch](https://github.com/RDBeefySquiddy/MetalFXPlayer/tree/feature/native-metalfx) contains the player, tests, build scripts and documentation. [Draft pull request #1](https://github.com/RDBeefySquiddy/MetalFXPlayer/pull/1) tracks review against the initial README on `main`.
 
-At the initial write attempt, the connected GitHub installation returned HTTP 403 “Resource not accessible by integration” for this newly created repository. Shell Git networking was unavailable in the coding environment. Publication is pending repository access or an ordinary authenticated terminal push; do not claim remote commits/PR exist without verifying them. BUILD.md includes commands for publishing the local main initialization and feature branch to an empty remote.
+Publication used the GitHub connector because shell Git could not resolve github.com. The published source commit `6041f2b` matches the tested local implementation tree. The first full project commit `c9df3f5` matches all 29 files and their Git modes from the original checkout. See [BUILD.md](BUILD.md) for checkout instructions.
 
 ## Next actions
 
-1. Finish remote synchronization if still blocked; inspect current remote state before creating branches or committing, since the owner may have initialized it separately.
-2. Run the built app and GPU self-test in a normal user session with Metal access. The CLI probe runs before GUI initialization.
-3. Run the manual acceptance matrix on SDR MP4/MOV, prioritizing Fit/Fill, actual scaler texture dimensions, playback/seek/audio sync and external-display fullscreen.
-4. Validate color/range/transfer with charts and native comparison before making accuracy claims. Inspect metadata fallback with actual HDR, wide-color and transformed fixtures.
-5. Profile only after correctness. Single command buffer ownership, main-actor scaler creation and fixed 60 Hz polling are deliberate baseline limitations.
-6. If MKV is the next priority, revisit the documented engine decision using actual current frame APIs and licensing. Do not pretend a libmpv Metal texture interface exists.
+1. Run the built app and GPU self-test in a normal user session with Metal access. The CLI probe runs before GUI initialization.
+2. Run the manual acceptance matrix on SDR MP4/MOV, prioritizing Fit/Fill, actual scaler texture dimensions, playback/seek/audio sync and external-display fullscreen.
+3. Validate color/range/transfer with charts and native comparison before making accuracy claims. Inspect metadata fallback with actual HDR, wide-color and transformed fixtures.
+4. Profile only after correctness. Single command buffer ownership, main-actor scaler creation and fixed 60 Hz polling are deliberate baseline limitations.
+5. If MKV is the next priority, revisit the documented engine decision using actual current frame APIs and licensing.
 
 ## Where to edit
 
